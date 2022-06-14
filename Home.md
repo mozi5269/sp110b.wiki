@@ -1,1 +1,1 @@
-Welcome to the sp110b wiki!
+## 不是原創，全是複製同學的
