@@ -1,4 +1,4 @@
-為 c6 編譯器加上 do ... while 語法的程式碼
+### 為 c6 編譯器加上 do ... while 語法的程式碼
 ```
 #include <stdio.h>
 
@@ -15,7 +15,7 @@ int main()
     return 0;
 }
 ```
-修改部分
+### 修改部分
 enum
 ```
 enum { // token : 0-127 直接用該字母表達， 128 以後用代號。
@@ -44,7 +44,7 @@ int compile(int fd) {
   return prog();
 }
 ```
-輸出結果
+### 輸出結果
 ```
 ./c6.exe dowhile.c
 11
