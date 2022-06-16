@@ -1,4 +1,4 @@
-code
+# code
 ```
 #include <assert.h>
 #include "compiler.h"
@@ -145,7 +145,7 @@ void parse() {
   PROG();
 }
 ```
-output
+# output
 ```
 s=0;
 i=1;
