@@ -1,6 +1,6 @@
 ### 程式碼
 
-修改自[這裡](https://github.com/spencertipping/jit-tutorial/blob/master/jitproto.c)
+
 
 ```
 #include <stdio.h>
@@ -39,3 +39,4 @@ int main() {
 [root@localhost jit]# ./jitPlus3
 plus3(5) = 8
 ```
+修改自[這裡](https://github.com/spencertipping/jit-tutorial/blob/master/jitproto.c)
