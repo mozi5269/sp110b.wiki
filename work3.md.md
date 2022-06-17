@@ -1,6 +1,8 @@
-程式碼
-修改自[這裡](https://github.com/spencertipping/jit-tutorial/blob/master/jitproto.c)
+### 程式碼
 
+修改自[[這裡](https://github.com/spencertipping/jit-tutorial/blob/master/jitproto.c)](https://github.com/spencertipping/jit-tutorial/blob/master/jitproto.c)
+
+```
 #include <stdio.h>
 #include <stdlib.h>
 #include <assert.h>
@@ -28,7 +30,12 @@ int main() {
   munmap(f, 4096);
   return 0;
 }
-結果
+```
+
+### 結果
+
+```
 [root@localhost jit]# gcc jitPlus3.c -o jitPlus3
 [root@localhost jit]# ./jitPlus3
 plus3(5) = 8
+```
