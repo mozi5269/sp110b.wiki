@@ -1,6 +1,6 @@
 ### 程式碼
 
-修改自[[這裡](https://github.com/spencertipping/jit-tutorial/blob/master/jitproto.c)](https://github.com/spencertipping/jit-tutorial/blob/master/jitproto.c)
+修改自[[這裡](https://github.com/spencertipping/jit-tutorial/blob/master/jitproto.c)]
 
 ```
 #include <stdio.h>
